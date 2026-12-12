@@ -54,6 +54,7 @@ jobs:
         path: ./dist
 
   deploy: #Second job
+    needs: [build]
     runs-on: self-hosted  # Runs on the IIS server same as bove
 
     steps:
