@@ -52,3 +52,13 @@ jobs:
       with:
         name: Dist_Angular
         path: ./dist
+
+  deploy: #Second job
+    runs-on: self-hosted  # Runs on the IIS server same as bove
+
+    steps:
+      - name: Download Artifact #the uploaded files in the previous step
+        uses: actions/download-artifact@v4
+        with:
+          name: Dist_Angular
+          path: C:\Users\AUTONOMA\Documents\Semana-15\publicacion
