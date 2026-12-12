@@ -58,7 +58,7 @@ jobs:
 
     steps:
       - name: Download Artifact #the uploaded files in the previous step
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v4.6.2
         with:
           name: Dist_Angular
           path: C:\Users\AUTONOMA\Documents\Semana-15\publicacion
