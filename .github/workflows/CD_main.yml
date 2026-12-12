@@ -1,0 +1,19 @@
+name: Node CD
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+
+  deploy: #Second job
+    runs-on: self-hosted  # Runs on the IIS server same as bove
+
+    steps:
+      - name: Download Artifact #the uploaded files in the previous step
+        uses: actions/download-artifact@v4
+        with:
+          name: Publica NestJS
+          path: C:\Users\AUTONOMA\Documents\Semana-15\publicacion
